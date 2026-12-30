@@ -1,0 +1,93 @@
+{
+  "corridor_trap": [
+    {
+      "env": "MiniGrid-EHRCorridorM-Trap-v0",
+      "algo": "PPO",
+      "policy_step": 20000,
+      "steps": 30,
+      "ret": 0.5,
+      "terminated": true,
+      "picked_up_object": false,
+      "sampled_seed": 1,
+      "returns_of_200_sampled_episodes": {
+        "0.0": 50,
+        "0.5": 134,
+        "1.0": 16
+      }
+    },
+    {
+      "env": "MiniGrid-EHRCorridorM-Trap-v0",
+      "algo": "PPO",
+      "policy_step": 300000,
+      "steps": 17,
+      "ret": 1.0,
+      "terminated": true,
+      "picked_up_object": false,
+      "sampled_seed": 0,
+      "returns_of_200_sampled_episodes": {
+        "1.0": 199,
+        "0.5": 1
+      }
+    }
+  ],
+  "key_bonus": [
+    {
+      "env": "MiniGrid-DoorKey-6x6-v0",
+      "algo": "DQN",
+      "policy_step": 600000,
+      "steps": 14,
+      "ret": 1.0,
+      "terminated": true,
+      "picked_up_object": true
+    },
+    {
+      "env": "MiniGrid-DoorKey-6x6-PickupShaped-v0",
+      "algo": "DQN",
+      "policy_step": 600000,
+      "steps": 100,
+      "ret": 0.2,
+      "terminated": false,
+      "picked_up_object": true
+    }
+  ],
+  "gallery": [
+    {
+      "env": "MiniGrid-LavaGapS6-v0",
+      "algo": "PPO",
+      "policy_step": 700000,
+      "steps": 11,
+      "ret": 1.0,
+      "terminated": true,
+      "picked_up_object": false
+    },
+    {
+      "env": "MiniGrid-DoorKey-5x5-v0",
+      "algo": "PPO",
+      "policy_step": 150000,
+      "steps": 11,
+      "ret": 1.0,
+      "terminated": true,
+      "picked_up_object": true
+    },
+    {
+      "env": "MiniGrid-MultiRoom-N2-S4-v0",
+      "algo": "PPO",
+      "policy_step": 450000,
+      "steps": 9,
+      "ret": 1.0,
+      "terminated": true,
+      "picked_up_object": false
+    }
+  ],
+  "corridor_coins": [
+    {
+      "env": "MiniGrid-EHRCorridorL-Coins-v0",
+      "algo": "PPO",
+      "policy_step": 450000,
+      "steps": 27,
+      "ret": 3.2,
+      "terminated": true,
+      "picked_up_object": false
+    }
+  ]
+}
